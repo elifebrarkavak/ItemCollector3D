@@ -37207,6 +37207,8 @@ MonoBehaviour:
   digClip: {fileID: 0}
   volume: 0.75
   minRepeatInterval: 0.05
+  revealClip: {fileID: 0}
+  revealVolume: 0.55
 --- !u!82 &1655111081
 AudioSource:
   m_ObjectHideFlags: 0
